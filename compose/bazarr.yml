@@ -5,7 +5,7 @@ services:
     container_name: bazarr
     security_opt:
       - no-new-privileges:true
-    restart: "no"
+    restart: unless-stopped
     networks:
       - default
     ports:

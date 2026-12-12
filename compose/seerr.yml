@@ -21,4 +21,4 @@ services:
       timeout: 3s
       interval: 15s
       retries: 3
-    restart: "no"
+    restart: unless-stopped
